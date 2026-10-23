@@ -22,9 +22,9 @@ short_bios:
   - 'My research interests include <strong>3D Scene Understanding</strong>, <strong>Embodied AI</strong>, and <strong>Autonomous Driving</strong>, with the goal of developing highly generalizable embodied foundation models.'
 
 show_portrait: true
-portrait_url: assets/images/photos/lixiang.jpg
-# portrait_caption: >-
-#   Photo by Manja Vitolic on Unsplash.
+portrait_url: assets/images/photos/icra2026.jpg
+portrait_caption: >-
+  Photo taken at the VIECON in Vienna, June 2026.
 
 education:
 - name: College of AI, Tsinghua University

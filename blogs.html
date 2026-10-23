@@ -1,0 +1,16 @@
+---
+layout: default
+title: Blogs
+navbar_name: Blogs
+---
+
+<div class="row">
+    <div class="col-12 col-lg-10">
+        <h2 class="pt-4">Blogs</h2>
+        <div class="my-0 p-0 bg-white shadow-sm rounded-sm">
+            {% for item in site.blogs %}
+                {% include widgets/blog_item.html item=item %}
+            {% endfor %}
+        </div>
+    </div>
+</div>

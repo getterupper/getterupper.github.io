@@ -40,7 +40,7 @@ experience:
 - name: OpenPhoenix Team
   logo: assets/images/badges/openphoenix.png
   position: Co-Founder
-  date: Oct. 2026 - Now
+  date: Aug. 2026 - Now
 - name: TARS Robotics | AWE Research Team
   logo: assets/images/badges/TARS.jpg
   position: Research Intern
@@ -57,15 +57,17 @@ experience:
 cv_link: https://getterupper.github.io/cv/CV.pdf
 
 awards:
+- name: Tsinghua Comprehensive Excellence Scholarship
+  date: 2026
 - name: Kindle Blue Scholarship
   date: 2025
 - name: '<strong>Tsinghua Doctoral Fellowship for Future Scholar</strong>'
   date: 2025
 - name: Outstanding Graduate of Department
   date: 2025
-- name: Tsinghua Excellent Academic Scholarship
+- name: Tsinghua Academic Excellence Scholarship
   date: 2022 / 2023 / 2024
-- name: Tsinghua Excellent Art Scholarship
+- name: Tsinghua Art Excellence Scholarship
   date: 2022 / 2023
 - name: Tsinghua Freshman Scholarship
   date: 2021

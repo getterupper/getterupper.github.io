@@ -38,4 +38,5 @@ plugins:
 collections:
   - publications
   - preprints
+  - blogs
   - news

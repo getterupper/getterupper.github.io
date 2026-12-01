@@ -1,7 +1,7 @@
 ---
 title:          "PokéVLA: Empowering Pocket-Sized Vision-Language-Action Model with Comprehensive World Knowledge Guidance"
 date:           2026-04-22 17:58:19 +0000
-selected:       true
+selected:       false
 pub:            "Preprint"
 pub_date:       "2026"
 highlight: >-

@@ -8,10 +8,10 @@ cover: assets/images/covers/phoenix.png
 highlight: >-
   By incorporating learned representations of scene structure into large-scale world–action pretraining, Phoenix improves future prediction and strengthens manipulation generalization across environments and robot embodiments, achieving state-of-the-art results on six manipulation benchmarks spanning simulation and the real world.
 authors:
-- Yupeng Zheng
-- Chaoyue Li
-- Linbo Wang
-- Xiang Li
+- Yupeng Zheng*
+- Chaoyue Li*
+- Linbo Wang*
+- Xiang Li*
 - Yuhang Zheng
 - Xiaotong Su
 - Songen Gu

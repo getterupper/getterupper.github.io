@@ -1,9 +1,9 @@
 ---
 title:          "Latent Action as Intention Enables Efficient Future Imagination for World Action Models"
-date:           2026-08-25 17:59:03 +0000
+date:           2026-12-01 18:00:00 +0000
 selected:       true
-pub:            "Preprint"
-pub_date:       "2026"
+pub:            "AAAI Conference on Artificial Intelligence (<strong>AAAI</strong>)"
+pub_date:       "2027"
 highlight: >-
     LAWA keeps the benefits of test-time future imagination for world action models while replacing expensive future-observation generation with compact latent intentions, yielding an effective trade-off among performance, generalization, and latency.
 cover:          assets/images/covers/lawa.png

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="44 44 424 424">
+  <title>42 — ringed planet</title>
+  <defs>
+    <clipPath id="globe"><circle cx="256" cy="256" r="168"/></clipPath>
+  </defs>
+  <rect width="512" height="512" fill="white"/>
+  <g transform="rotate(-12 256 256)">
+    <!-- Rear ring is occluded by the white clearance and planet. -->
+    <ellipse cx="256" cy="246" rx="205" ry="65" fill="none" stroke="black" stroke-width="15"/>
+    <circle cx="256" cy="256" r="182" fill="white"/>
+    <circle cx="256" cy="256" r="176" fill="black"/>
+    <g fill="white" clip-path="url(#globe)">
+      <g transform="translate(-20.48 -20.48) scale(1.08)">
+      <!-- One closed 4 with one counter, crossbar and continuous stem. -->
+      <path stroke="white" stroke-width="6" stroke-linejoin="round" fill-rule="evenodd" d="M188.14 117.91 Q196.01 109.96 208.36 108.13 Q218.20 105.01 225.12 106.31 Q238.36 105.43 237.91 120.39 C231.96 170.38 232.13 223.13 236.02 269.96 L247.01 269.99 Q260.00 270.00 259.98 284.00 L259.96 299.00 Q259.93 312.99 247.15 312.97 L236.34 312.84 C240.63 342.84 242.01 369.82 237.80 387.63 Q236.46 402.49 225.79 401.79 Q214.25 400.69 205.11 396.68 Q192.29 391.95 191.01 379.42 C184.33 356.69 181.61 333.59 182.26 310.72 Q149.94 310.11 117.96 300.76 Q101.93 296.53 100.99 284.95 L102.35 273.46 Q103.11 266.00 109.00 257.69 C130.00 211.00 151.00 173.00 176.59 132.99 Q182.18 123.64 188.14 117.91 Z M154.06 266.19 Q151.16 271.67 158.15 271.84 Q171.14 273.08 185.11 272.39 C183.01 250.23 183.32 228.10 186.07 203.93 Z"/>
+      <!-- A single 2 contour: bowl, diagonal, and exactly one bottom foot. -->
+      <path transform="translate(20.48 20.48) scale(.92)" stroke="white" stroke-width="22" stroke-linejoin="round" d="M254.06 180.00 C255.09 126.00 278.86 103.73 319.29 108.63 C358.85 117.88 391.32 155.02 397.41 189.81 C400.73 221.21 385.90 245.44 359.86 270.77 C339.37 292.10 314.00 326.00 296.00 350.00 C322.00 353.00 346.81 347.00 370.66 338.00 Q383.59 334.00 382.00 347.00 L377.37 361.00 Q374.48 373.00 362.64 379.00 C330.72 388.20 304.94 398.86 281.00 399.20 Q265.82 399.88 266.07 383.89 L266.45 353.92 Q266.58 341.93 275.40 331.78 C293.49 306.48 306.86 278.58 325.00 253.10 C350.47 225.12 363.36 206.56 361.92 188.24 C359.81 168.10 344.34 154.78 326.48 152.31 C307.69 150.32 298.03 164.28 298.76 183.02 Q299.18 196.82 285.44 196.38 L267.78 196.06 Q253.06 196.00 254.06 180.00 Z"/>
+      </g>
+    </g>
+    <!-- Front arc alone is overlaid, with continuous white separation. -->
+    <path d="M51 246 A205 65 0 0 0 461 246" fill="none" stroke="white" stroke-width="27"/>
+    <path d="M51 246 A205 65 0 0 0 461 246" fill="none" stroke="black" stroke-width="15" stroke-linecap="round"/>
+  </g>
+</svg>

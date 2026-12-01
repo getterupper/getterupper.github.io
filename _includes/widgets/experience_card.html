@@ -57,6 +57,16 @@
                         </div>
                     </div>
                     {% endif %}
+                    {% if site.data.profile.services %}
+                    <div class="col-md-6">
+                        <div class="mx-2 my-1">
+                            <h6>Services</h6>
+                            {% for item in site.data.profile.services %}
+                            <p class="small my-0"><strong>{{ item.role | escape }}</strong>: {{ item.venues | escape }}</p>
+                            {% endfor %}
+                        </div>
+                    </div>
+                    {% endif %}
                 </div>
 
             </div>

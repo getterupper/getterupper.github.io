@@ -21,9 +21,9 @@
                         <figure class="figure">
                             <img 
                                 src="{{ site.data.profile.portrait_url }}" 
-                                class="figure-img img-fluid img-thumbnail" 
-                                style="width: 210px; height: 280px; object-fit: cover;"
-                                alt="{{ site.data.profile.primary_name }} at ICRA 2026 in Vienna"
+                                class="figure-img img-fluid img-thumbnail"
+                                style="width: 230px; height: auto;"
+                                alt="{{ site.data.profile.primary_name }} at Sheena Ringo's concert in Oita"
                                 data-toggle="tooltip" 
                                 data-placement="top" 
                                 title="{{ site.data.profile.portrait_caption }}"
@@ -78,8 +78,13 @@
                         {% endif %}
 
                         {% if site.data.profile.cv_link %}
-                        <a target="_blank" href="{{ site.data.profile.cv_link }}">
+                        <a class="pr-3 no-break" target="_blank" href="{{ site.data.profile.cv_link }}">
                             <i class="fas fa-file-alt"></i> CV
+                        </a>
+                        {% endif %}
+                        {% if site.data.profile.roadmap_link %}
+                        <a class="no-break" target="_blank" rel="noopener" href="{{ site.data.profile.roadmap_link | relative_url }}">
+                            <i class="fas fa-route" aria-hidden="true"></i> Roadmap
                         </a>
                         {% endif %}
                     </div>

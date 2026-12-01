@@ -18,13 +18,13 @@ github: getterupper
 
 short_bios:
   - 'I am currently a second-year Ph.D. student at <a href="https://collegeai.tsinghua.edu.cn" target="_blank">CollegeAI, THU</a>, advised by Prof. <a href="https://air.tsinghua.edu.cn/en/info/1046/1621.htm">Yilun Chen<a/> and Prof. <a href="https://air.tsinghua.edu.cn/en/info/1046/1188.htm">Ya-Qin Zhang<a/>. Prior to that, I received my B.Eng. degree from <a href="https://www.cs.tsinghua.edu.cn" target="_blank">Dept. of Computer Sci. & Tech., THU</a>.'
-  - 'I am also an intern of <a href="https://tarsrobot.jobs.feishu.cn" target="_blank">TARS Robotics</a>. Prior to that, I had the pleasure of interning at <a href="https://air.tsinghua.edu.cn" target="_blank">AIR, THU</a>.'
+  - 'I am also an intern of <a href="https://tarsrobot.jobs.feishu.cn" target="_blank">TARS Robotics</a> and the co-founder of <a href="https://github.com/OpenPhoenix-Team" target="_blank">OpenPhoenix Team</a>. Prior to that, I had the pleasure of interning at <a href="https://air.tsinghua.edu.cn" target="_blank">AIR, THU</a>.'
   - 'My research interests include <strong>3D Scene Understanding</strong>, <strong>Embodied AI</strong>, and <strong>Autonomous Driving</strong>, with the goal of developing highly generalizable embodied foundation models.'
 
 show_portrait: true
-portrait_url: assets/images/photos/icra2026.jpg
+portrait_url: assets/images/photos/sheenaringo2026.jpg
 portrait_caption: >-
-  Photo taken at the VIECON in Vienna, June 2026.
+  Photo taken at Sheena Ringo's concert in Oita, November 2026.
 
 education:
 - name: College of AI, Tsinghua University
@@ -55,8 +55,15 @@ experience:
   date: Jul. 2024 - Sept. 2024
 
 cv_link: https://getterupper.github.io/cv/CV.pdf
+roadmap_link: /cv/Roadmap-PhD-v1.pdf
+
+services:
+- role: Reviewer
+  venues: TPAMI, T-RO, T-RL, CVPR, ACM MM, ICRA
 
 awards:
+- name: "<strong>THU AIR Dean's Award for Outstanding Scholarship</strong>"
+  date: 2026
 - name: Tsinghua Comprehensive Excellence Scholarship
   date: 2026
 - name: Kindle Blue Scholarship

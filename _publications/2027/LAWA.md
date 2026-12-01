@@ -1,6 +1,6 @@
 ---
 title:          "Latent Action as Intention Enables Efficient Future Imagination for World Action Models"
-date:           2026-12-01 18:00:00 +0000
+date:           2026-12-01 18:00:00 +0800
 selected:       true
 pub:            "AAAI Conference on Artificial Intelligence (<strong>AAAI</strong>)"
 pub_date:       "2027"

@@ -37,4 +37,5 @@ links:
   Project Page: https://wiyh.tars-ai.com
   Paper: https://arxiv.org/abs/2512.24310
   Code: https://github.com/tars-robotics/World-In-Your-Hands
+  Dataset: https://huggingface.co/datasets/tars-robotics/WIYH
 ---

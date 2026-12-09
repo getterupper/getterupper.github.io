@@ -1,8 +1,8 @@
 ---
 title:          "OmniVTA: Visuo-Tactile World Modeling for Contact-Rich Robotic Manipulation"
-date:           2026-03-19 17:52:42 +0000
+date:           2026-12-08 18:09:01 +0000
 selected:       false
-pub:            "Preprint"
+pub:            "IEEE Transactions on Robotics (<strong>T-RO</strong>)"
 pub_date:       "2026"
 highlight: >-
    We introduce OmniViTac, a large-scale visuo-tactile-action dataset, and OmniVTA, a world-model-based framework that combines predictive contact modeling with high-frequency tactile feedback for robust contact-rich manipulation.
@@ -25,4 +25,5 @@ authors:
 links:
   Project Page: https://mrsecant.github.io/OmniVTA
   Paper: https://arxiv.org/abs/2603.19201
+  Dataset: https://huggingface.co/datasets/tars-robotics/OmniVitac
 ---
